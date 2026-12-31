@@ -68,6 +68,7 @@
             </span>
           </button>
           <button type="button" class="tab-btn" data-tab="guide" role="tab" aria-selected="false" id="nav-guide">3D Form Guide</button>
+          <button type="button" class="tab-btn" data-tab="vitals" role="tab" aria-selected="false" id="nav-vitals">Recovery</button>
           <button type="button" class="tab-btn" data-tab="overview" role="tab" aria-selected="false" id="nav-overview">Overview</button>
           <button type="button" class="tab-btn" data-tab="progress" role="tab" aria-selected="false" id="nav-progress">Progress &amp; PRs</button>
           <button type="button" class="tab-btn" data-tab="history" role="tab" aria-selected="false" id="nav-history">History</button>
@@ -94,6 +95,7 @@
     <main id="tab-plan" class="space-y-4 sm:space-y-5"></main>
     <main id="tab-logger" class="hidden space-y-4"></main>
     <main id="tab-guide" class="hidden space-y-4 sm:space-y-5"></main>
+    <main id="tab-vitals" class="hidden space-y-4 sm:space-y-5"></main>
     <main id="tab-overview" class="hidden space-y-4 sm:space-y-5"></main>
     <main id="tab-progress" class="hidden space-y-4 sm:space-y-5"></main>
     <main id="tab-history" class="hidden space-y-4 sm:space-y-5"></main>
@@ -144,6 +146,37 @@
           navPlan: '12-Week Plan',
           navLogger: 'Log Workout',
           navGuide: '3D Form Guide',
+          navVitals: 'Recovery',
+          vitalsTitle: 'Recovery · Sleep · Strain',
+          vitalsSub: 'WHOOP-style daily readiness from your metrics & workouts',
+          recoveryWord: 'Recovery',
+          sleepPerfWord: 'Sleep Performance',
+          strainWord: 'Daily Strain',
+          strainScale: '0–21 scale',
+          greenAdvice: 'Green Recovery — great day to push progressive overload (+5% load).',
+          yellowAdvice: 'Yellow Recovery — stick to planned weight & crisp form.',
+          redAdvice: 'Red Recovery — focus on mobility, light walk, hydration & early sleep.',
+          noVitalsAdvice: 'Log your sleep, HRV & resting HR (or import Apple/Google Health) to calculate Recovery.',
+          checkinTitle: 'Daily Morning Check-In',
+          sleepHrs: 'Sleep (hrs)',
+          sleepMin: 'Sleep (min)',
+          deepMin: 'Deep (min)',
+          remMin: 'REM (min)',
+          hrvLabel: 'HRV (ms)',
+          rhrLabel: 'Resting HR (bpm)',
+          spo2Label: 'SpO2 (%)',
+          respLabel: 'Resp. Rate',
+          energyLabel: 'Energy',
+          saveVitals: 'Save Check-In',
+          trendTitle: '14-Day Recovery vs Strain',
+          trendSub: 'Green/Yellow/Red bars = Recovery % · Line = Daily Strain',
+          importTitle: 'Import Apple / Google Health Data',
+          importSub: 'Supports Health Auto Export (.json), Apple Health (export.xml), and WHOOP/Google Health (.csv)',
+          importBtn: 'Import Health File',
+          loadVitalsDemo: 'Preview 14-Day Sample',
+          clearVitals: 'Clear Health Data',
+          journalTitle: 'Daily Habits Journal',
+          baselineLabel: '14d Baseline',
           navOverview: 'Overview',
           navProgress: 'Progress & PRs',
           navHistory: 'History',
@@ -260,6 +293,37 @@
           navPlan: '૧૨-અઠવાડિયાનો પ્લાન',
           navLogger: 'વર્કઆઉટ લૉગ',
           navGuide: '3D ફોર્મ ગાઇડ',
+          navVitals: 'રિકવરી',
+          vitalsTitle: 'રિકવરી · ઊંઘ · સ્ટ્રેન (WHOOP-Style)',
+          vitalsSub: 'તમારી ઊંઘ, HRV, હાર્ટ રેટ અને વર્કઆઉટ પરથી આજની તૈયારી',
+          recoveryWord: 'રિકવરી',
+          sleepPerfWord: 'સ્લીપ પરફોર્મન્સ',
+          strainWord: 'આજનું સ્ટ્રેન',
+          strainScale: '0–21 સ્કેલ',
+          greenAdvice: 'ગ્રીન રિકવરી — આજે પૂરી તાકાતથી ટ્રેનિંગ અને +5% વજન વધારવા શ્રેષ્ઠ દિવસ!',
+          yellowAdvice: 'યેલો રિકવરી — નક્કી કરેલું વજન અને સાચા ફોર્મ પર ધ્યાન આપો.',
+          redAdvice: 'રેડ રિકવરી — આજે હળવું વૉક, સ્ટ્રેચિંગ, પાણી અને વહેલી ઊંઘ પર ધ્યાન આપો.',
+          noVitalsAdvice: 'રિકવરી સ્કોર જોવા ઊંઘ, HRV અને Resting HR લૉગ કરો (અથવા Apple/Google Health ઇમ્પોર્ટ કરો).',
+          checkinTitle: 'રોજનું મોર્નિંગ ચેક-ઇન',
+          sleepHrs: 'ઊંઘ (કલાક)',
+          sleepMin: 'મિનિટ',
+          deepMin: 'ડીપ (મિનિટ)',
+          remMin: 'REM (મિનિટ)',
+          hrvLabel: 'HRV (ms)',
+          rhrLabel: 'Resting HR (bpm)',
+          spo2Label: 'SpO2 (%)',
+          respLabel: 'શ્વાસ દર',
+          energyLabel: 'એનર્જી',
+          saveVitals: 'ચેક-ઇન સેવ કરો',
+          trendTitle: '૧૪-દિવસ રિકવરી vs સ્ટ્રેન',
+          trendSub: 'બાર = રિકવરી % · લાઇન = સ્ટ્રેન (0–21)',
+          importTitle: 'Apple / Google Health ડેટા ઇમ્પોર્ટ',
+          importSub: 'Health Auto Export (.json), Apple Health (export.xml) અને WHOOP/Google (.csv) સપોર્ટ કરે છે',
+          importBtn: 'હેલ્થ ફાઇલ ઇમ્પોર્ટ કરો',
+          loadVitalsDemo: '૧૪-દિવસ સેમ્પલ જુઓ',
+          clearVitals: 'હેલ્થ ડેટા સાફ કરો',
+          journalTitle: 'રોજની ટેવો (Journal)',
+          baselineLabel: '૧૪-દિવસ એવરેજ',
           navOverview: 'ઓવરવ્યૂ',
           navProgress: 'પ્રગતિ & PR',
           navHistory: 'હિસ્ટ્રી',
@@ -872,6 +936,7 @@
           guideFilter: 'All', guideQuery: '',
           historyQuery: '', historyTag: 'All', prMuscleFilter: 'All', prQuery: '',
           calcWeightKg: 20, calcReps: 10, isSampleData: false,
+          vitalsLogs: {}, vitalsDate: TODAY_STR,
         };
       }
       function loadState() {
@@ -1573,6 +1638,483 @@
         document.getElementById('guide-search').oninput = (e) => { state.guideQuery = e.target.value; renderGuide(); const el = document.getElementById('guide-search'); el.focus(); el.setSelectionRange(el.value.length, el.value.length); };
       }
 
+
+      // --- WHOOP-Style Vitals Engine (Recovery, Sleep Performance, Auto Strain 0-21) ---
+      const JOURNAL_HABITS = [
+        { id: 'hydration', en: '3L+ Water', gu: '3L+ પાણી', warn: false },
+        { id: 'protein', en: 'Protein Goal', gu: 'પ્રોટીન પૂરું', warn: false },
+        { id: 'creatine', en: 'Creatine', gu: 'ક્રિએટાઇન', warn: false },
+        { id: 'steps', en: '8k+ Steps', gu: '8k+ સ્ટેપ્સ', warn: false },
+        { id: 'late_caffeine', en: 'Late Caffeine', gu: 'મોડે ચા/કોફી', warn: true },
+        { id: 'soreness', en: 'Sore Muscles', gu: 'સ્નાયુ દુખાવો', warn: true },
+        { id: 'high_stress', en: 'High Stress', gu: 'વધુ સ્ટ્રેસ', warn: true },
+      ];
+
+      function computeDailyStrainForDate(dateStr) {
+        const dayWorkouts = state.workouts.filter((w) => w.date === dateStr);
+        if (!dayWorkouts.length) return state.vitalsLogs?.[dateStr]?.manualStrain || 0;
+        let load = 0;
+        for (const w of dayWorkouts) {
+          const { vol, sets, cardioMin } = calcWorkoutVolume(w);
+          const avgHrBonus = w.exercises.reduce((m, ex) => Math.max(m, ...ex.sets.map((s) => Number(s.avgHr) || 0)), 0);
+          const hrMult = avgHrBonus >= 135 ? 1.25 : avgHrBonus >= 120 ? 1.12 : 1;
+          load += (sets * 2.2) + (vol / 220) + (cardioMin * 0.65 * hrMult);
+        }
+        // Logarithmic WHOOP-like 0..21 mapping
+        const strain = Math.min(20.8, 21 * (1 - Math.exp(-load / 52)));
+        return Math.round(strain * 10) / 10;
+      }
+
+      function computeVitalsBaselines(refDate) {
+        const entries = Object.entries(state.vitalsLogs || {})
+          .filter(([d]) => d < refDate && diffDays(d, refDate) <= 30)
+          .map(([, v]) => v);
+        const avg = (arr) => arr.length ? arr.reduce((a, b) => a + b, 0) / arr.length : null;
+        return {
+          hrv: avg(entries.map((e) => Number(e.hrv)).filter((x) => x > 0)) || 55,
+          rhr: avg(entries.map((e) => Number(e.rhr)).filter((x) => x > 0)) || 60,
+          sleepMin: avg(entries.map((e) => Number(e.sleepTotalMin)).filter((x) => x > 0)) || 450,
+          count: entries.length,
+        };
+      }
+
+      function computeVitalsScores(dateStr) {
+        const log = state.vitalsLogs?.[dateStr] || null;
+        const strain = computeDailyStrainForDate(dateStr);
+        if (!log) return { hasData: false, recovery: null, sleepPct: null, strain, zone: 'none', baselines: computeVitalsBaselines(dateStr) };
+
+        const baselines = computeVitalsBaselines(dateStr);
+        const prevStrain = computeDailyStrainForDate(addDays(dateStr, -1));
+        const sleepNeedMin = Math.round(450 + Math.min(60, prevStrain * 3.2)); // 7h30m + strain recovery need
+        const sleepTotal = Number(log.sleepTotalMin) || 0;
+        const sleepPct = sleepTotal > 0 ? Math.max(0, Math.min(100, Math.round((sleepTotal / sleepNeedMin) * 100))) : null;
+
+        // Weighted WHOOP-inspired recovery score (HRV 45%, RHR 25%, Sleep 20%, SpO2/Resp 10%)
+        let scoreSum = 0, wSum = 0;
+        if (Number(log.hrv) > 0) {
+          const ratio = Number(log.hrv) / baselines.hrv;
+          const hrvScore = Math.max(10, Math.min(100, 66 + (ratio - 1) * 95));
+          scoreSum += hrvScore * 0.45; wSum += 0.45;
+        }
+        if (Number(log.rhr) > 0) {
+          const diff = baselines.rhr - Number(log.rhr); // lower RHR is better
+          const rhrScore = Math.max(10, Math.min(100, 68 + diff * 6.5));
+          scoreSum += rhrScore * 0.25; wSum += 0.25;
+        }
+        if (sleepPct !== null) {
+          scoreSum += sleepPct * 0.20; wSum += 0.20;
+        }
+        if (Number(log.spo2) > 0) {
+          const spo2Score = Math.max(20, Math.min(100, 100 - Math.max(0, 97 - Number(log.spo2)) * 12));
+          scoreSum += spo2Score * 0.10; wSum += 0.10;
+        }
+        const recovery = wSum > 0 ? Math.max(1, Math.min(100, Math.round(scoreSum / wSum))) : null;
+        const zone = recovery === null ? 'none' : recovery >= 67 ? 'green' : recovery >= 34 ? 'yellow' : 'red';
+        return { hasData: recovery !== null || sleepPct !== null, recovery, sleepPct, sleepNeedMin, strain, zone, log, baselines };
+      }
+
+      function generateSampleVitals() {
+        const logs = {};
+        for (let i = 13; i >= 0; i--) {
+          const d = addDays(TODAY_STR, -i);
+          const wave = Math.sin(i * 0.9);
+          const sleepMin = Math.round(420 + (wave * 42) + (i % 3 === 0 ? 25 : -10));
+          const deep = Math.round(sleepMin * (0.17 + (i % 4) * 0.015));
+          const rem = Math.round(sleepMin * (0.21 + (i % 3) * 0.012));
+          const hrv = Math.round(58 + wave * 13 + (i % 5 === 0 ? -7 : 3));
+          const rhr = Math.round(58 - wave * 3.5 + (i % 5 === 0 ? 3 : 0));
+          const strainVal = Math.round((8.5 + (i % 4) * 2.6) * 10) / 10;
+          logs[d] = {
+            sleepTotalMin: Math.max(300, sleepMin),
+            deepMin: deep,
+            remMin: rem,
+            hrv: Math.max(28, hrv),
+            rhr: Math.max(46, rhr),
+            spo2: 97 + (i % 2),
+            respRate: 14.2,
+            energy: wave > 0.3 ? 5 : wave > -0.3 ? 4 : 3,
+            manualStrain: strainVal,
+            habits: i % 2 === 0 ? ['hydration', 'protein', 'creatine'] : ['hydration', 'steps'],
+          };
+        }
+        return logs;
+      }
+
+      function renderRingSVG(pct, max, colorVar, labelTop, labelSub) {
+        const r = 50, circ = 2 * Math.PI * r;
+        const clamped = pct === null ? 0 : Math.max(0, Math.min(max, pct));
+        const offset = circ * (1 - clamped / max);
+        return `
+          <div class="vitals-ring-wrap">
+            <svg width="124" height="124" viewBox="0 0 124 124" aria-hidden="true">
+              <circle cx="62" cy="62" r="${r}" fill="none" stroke="var(--secondary)" stroke-width="11" />
+              <circle cx="62" cy="62" r="${r}" fill="none" stroke="${colorVar}" stroke-width="11"
+                stroke-linecap="round" stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${offset.toFixed(1)}"
+                transform="rotate(-90 62 62)" style="transition: stroke-dashoffset 0.5s ease;" />
+            </svg>
+            <div class="vitals-ring-center tabular-nums">
+              <div class="text-xl font-bold leading-tight">${escapeHtml(labelTop)}</div>
+              <div class="text-xs text-[var(--muted-foreground)]">${escapeHtml(labelSub)}</div>
+            </div>
+          </div>
+        `;
+      }
+
+      let vitalsChartInstance = null;
+      function drawVitalsTrendChart(hoverIdx = -1) {
+        const canvas = document.getElementById('vitals-trend-chart'); if (!canvas) return;
+        const days = Array.from({ length: 14 }, (_, i) => {
+          const d = addDays(state.vitalsDate || TODAY_STR, -(13 - i));
+          return { date: d, score: computeVitalsScores(d) };
+        });
+        const { ctx, width, height } = setupCanvasHiDPI(canvas, window.innerWidth < 640 ? 210 : 240);
+        const muted = cssVar('--muted-foreground', '#9ca3af'), border = cssVar('--card-border', '#374151');
+        const cGreen = cssVar('--success', '#22c55e'), cYellow = cssVar('--warning', '#f59e0b'), cRed = cssVar('--error', '#ef4444'), cBlue = cssVar('--chart-1', '#60a5fa');
+        const hasAny = days.some((x) => x.score.recovery !== null || x.score.strain > 0);
+        if (!hasAny) {
+          ctx.fillStyle = muted; ctx.font = '13px system-ui'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+          ctx.fillText(t('noVitalsAdvice'), width / 2, height / 2);
+          vitalsChartInstance = { rects: [], days }; return;
+        }
+        const padL = 38, padR = 34, padT = 18, padB = 30, pW = width - padL - padR, pH = height - padT - padB;
+        ctx.font = '12px system-ui'; ctx.textBaseline = 'middle';
+        [0, 50, 100].forEach((v) => {
+          const y = padT + pH - (v / 100) * pH;
+          ctx.strokeStyle = border; ctx.setLineDash(v === 0 ? [] : [3, 4]); ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(width - padR, y); ctx.stroke(); ctx.setLineDash([]);
+          ctx.fillStyle = muted; ctx.textAlign = 'right'; ctx.fillText(`${v}%`, padL - 6, y);
+        });
+        ctx.textAlign = 'left'; ctx.fillStyle = cBlue; ctx.fillText('21', width - padR + 6, padT); ctx.fillText('0', width - padR + 6, padT + pH);
+        const slotW = pW / days.length, barW = Math.max(6, Math.min(24, slotW * 0.56)), rects = [];
+        days.forEach((item, i) => {
+          const rec = item.score.recovery;
+          rects.push({ x: padL + i * slotW, w: slotW, item });
+          if (rec !== null) {
+            const bh = Math.max(4, (rec / 100) * pH), x = padL + i * slotW + (slotW - barW) / 2, y = padT + pH - bh;
+            ctx.fillStyle = item.score.zone === 'green' ? cGreen : item.score.zone === 'yellow' ? cYellow : cRed;
+            ctx.globalAlpha = hoverIdx === -1 ? 0.85 : (i === hoverIdx ? 1 : 0.35);
+            const r = Math.min(4, barW / 2, bh);
+            ctx.beginPath(); ctx.moveTo(x, padT + pH); ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.lineTo(x + barW - r, y); ctx.quadraticCurveTo(x + barW, y, x + barW, y + r); ctx.lineTo(x + barW, padT + pH); ctx.closePath(); ctx.fill();
+            ctx.globalAlpha = 1;
+          }
+          if (i % (width < 520 ? 3 : 2) === 0 || i === days.length - 1) {
+            ctx.fillStyle = muted; ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillText(fmtAxisDate(item.date), padL + i * slotW + slotW / 2, padT + pH + 8);
+          }
+        });
+        // Strain overlay line (0..21)
+        ctx.strokeStyle = cBlue; ctx.lineWidth = 2.2; ctx.lineJoin = 'round'; ctx.beginPath();
+        let started = false;
+        days.forEach((item, i) => {
+          const cx = padL + i * slotW + slotW / 2, cy = padT + pH - (Math.min(21, item.score.strain) / 21) * pH;
+          if (!started) { ctx.moveTo(cx, cy); started = true; } else ctx.lineTo(cx, cy);
+        });
+        ctx.stroke();
+        days.forEach((item, i) => {
+          const cx = padL + i * slotW + slotW / 2, cy = padT + pH - (Math.min(21, item.score.strain) / 21) * pH;
+          ctx.fillStyle = cBlue; ctx.beginPath(); ctx.arc(cx, cy, i === hoverIdx ? 5 : 3, 0, Math.PI * 2); ctx.fill();
+        });
+        vitalsChartInstance = { rects, days };
+      }
+
+      // Universal parser for Health Auto Export JSON, Apple Health export.xml, and WHOOP/Google Health CSV
+      function importHealthFile(file) {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const text = String(reader.result || '');
+          const name = (file.name || '').toLowerCase();
+          if (!state.vitalsLogs) state.vitalsLogs = {};
+          let importedDays = 0;
+
+          try {
+            if (name.endsWith('.json')) {
+              const json = JSON.parse(text);
+              const metrics = json?.data?.metrics || json?.metrics || [];
+              const upsert = (d, patch) => {
+                if (!d || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+                state.vitalsLogs[d] = { ...(state.vitalsLogs[d] || {}), ...patch };
+                importedDays += 1;
+              };
+              if (Array.isArray(metrics)) {
+                for (const m of metrics) {
+                  const mn = String(m.name || '').toLowerCase();
+                  for (const pt of (m.data || [])) {
+                    const day = String(pt.date || '').slice(0, 10);
+                    const qty = Number(pt.qty ?? pt.value ?? pt.Avg ?? pt.totalSleep);
+                    if (!day) continue;
+                    if (mn.includes('heart_rate_variability') || mn.includes('hrv')) { if (qty > 0) upsert(day, { hrv: Math.round(qty) }); }
+                    else if (mn.includes('resting_heart_rate')) { if (qty > 0) upsert(day, { rhr: Math.round(qty) }); }
+                    else if (mn.includes('oxygen') || mn.includes('spo2')) { if (qty > 0) upsert(day, { spo2: qty <= 1 ? Math.round(qty * 100) : Math.round(qty) }); }
+                    else if (mn.includes('respiratory')) { if (qty > 0) upsert(day, { respRate: Math.round(qty * 10) / 10 }); }
+                    else if (mn.includes('sleep')) {
+                      const hrs = Number(pt.totalSleep ?? pt.asleep ?? qty);
+                      if (hrs > 0) upsert(day, { sleepTotalMin: Math.round(hrs < 24 ? hrs * 60 : hrs), deepMin: pt.deep ? Math.round(pt.deep < 24 ? pt.deep * 60 : pt.deep) : undefined, remMin: pt.rem ? Math.round(pt.rem < 24 ? pt.rem * 60 : pt.rem) : undefined });
+                    }
+                  }
+                }
+              }
+            } else if (name.endsWith('.xml')) {
+              // Lightweight regex extractor for Apple Health export.xml (recent 60 days)
+              const cutoff = addDays(TODAY_STR, -60);
+              const byDay = {};
+              const recRe = /<Record\s+[^>]*type="(HKQuantityTypeIdentifierHeartRateVariabilitySDNN|HKQuantityTypeIdentifierRestingHeartRate|HKQuantityTypeIdentifierOxygenSaturation|HKQuantityTypeIdentifierRespiratoryRate|HKCategoryTypeIdentifierSleepAnalysis)"[^>]*startDate="(\d{4}-\d{2}-\d{2})[^"]*"[^>]*value="([^"]+)"/g;
+              let m;
+              while ((m = recRe.exec(text)) !== null) {
+                const [, type, day, val] = m;
+                if (day < cutoff) continue;
+                const num = parseFloat(val);
+                byDay[day] = byDay[day] || { hrv: [], rhr: [], spo2: [], resp: [] };
+                if (type.includes('HRV') || type.includes('HeartRateVariability')) { if (!isNaN(num)) byDay[day].hrv.push(num); }
+                else if (type.includes('RestingHeartRate')) { if (!isNaN(num)) byDay[day].rhr.push(num); }
+                else if (type.includes('Oxygen')) { if (!isNaN(num)) byDay[day].spo2.push(num <= 1 ? num * 100 : num); }
+                else if (type.includes('Respiratory')) { if (!isNaN(num)) byDay[day].resp.push(num); }
+              }
+              const avg = (a) => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null;
+              for (const [d, o] of Object.entries(byDay)) {
+                const patch = {};
+                if (o.hrv.length) patch.hrv = Math.round(avg(o.hrv));
+                if (o.rhr.length) patch.rhr = Math.round(avg(o.rhr));
+                if (o.spo2.length) patch.spo2 = Math.round(avg(o.spo2));
+                if (o.resp.length) patch.respRate = Math.round(avg(o.resp) * 10) / 10;
+                if (Object.keys(patch).length) { state.vitalsLogs[d] = { ...(state.vitalsLogs[d] || {}), ...patch }; importedDays++; }
+              }
+            } else {
+              // CSV (WHOOP / Google Health / generic spreadsheet)
+              const lines = text.split(/\r?\n/).filter(Boolean);
+              if (lines.length < 2) throw new Error('Empty CSV');
+              const headers = lines[0].split(',').map((h) => h.trim().toLowerCase().replace(/["']/g, ''));
+              const findCol = (pats) => headers.findIndex((h) => pats.some((p) => h.includes(p)));
+              const cDate = findCol(['date', 'cycle start', 'day']);
+              const cHrv = findCol(['hrv']);
+              const cRhr = findCol(['resting heart', 'rhr']);
+              const cSleep = findCol(['asleep duration', 'sleep_min', 'sleep duration', 'sleep hours', 'sleep']);
+              const cSpo2 = findCol(['blood oxygen', 'spo2']);
+              const cStrain = findCol(['day strain', 'strain']);
+              if (cDate < 0) throw new Error('No date column');
+              for (let i = 1; i < lines.length; i++) {
+                const cols = lines[i].split(',').map((x) => x.trim().replace(/["']/g, ''));
+                const d = (cols[cDate] || '').slice(0, 10);
+                if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
+                const patch = {};
+                if (cHrv >= 0 && Number(cols[cHrv]) > 0) patch.hrv = Math.round(Number(cols[cHrv]));
+                if (cRhr >= 0 && Number(cols[cRhr]) > 0) patch.rhr = Math.round(Number(cols[cRhr]));
+                if (cSleep >= 0 && Number(cols[cSleep]) > 0) { const s = Number(cols[cSleep]); patch.sleepTotalMin = Math.round(s < 24 ? s * 60 : s); }
+                if (cSpo2 >= 0 && Number(cols[cSpo2]) > 0) patch.spo2 = Math.round(Number(cols[cSpo2]));
+                if (cStrain >= 0 && Number(cols[cStrain]) > 0) patch.manualStrain = Math.round(Number(cols[cStrain]) * 10) / 10;
+                if (Object.keys(patch).length) { state.vitalsLogs[d] = { ...(state.vitalsLogs[d] || {}), ...patch }; importedDays++; }
+              }
+            }
+            if (importedDays === 0) {
+              showToast(state.lang === 'gu' ? 'ફાઇલમાં માન્ય ડેટા મળ્યો નથી' : 'No matching health rows found in file', 'error');
+              return;
+            }
+            saveState(); renderVitals();
+            showToast(state.lang === 'gu' ? `હેલ્થ ડેટા ઇમ્પોર્ટ થયો (${importedDays} અપડેટ)` : `Health data imported (${importedDays} updates)!`, 'success');
+          } catch {
+            showToast(state.lang === 'gu' ? 'ફાઇલ વાંચવામાં ભૂલ' : 'Could not parse health file', 'error');
+          }
+        };
+        reader.readAsText(file);
+      }
+
+      // --- Tab: WHOOP-Style Recovery / Sleep / Strain ---
+      function renderVitals() {
+        const root = document.getElementById('tab-vitals');
+        const dateStr = state.vitalsDate || TODAY_STR;
+        if (!state.vitalsLogs) state.vitalsLogs = {};
+        const log = state.vitalsLogs[dateStr] || { sleepTotalMin: 450, deepMin: 80, remMin: 95, hrv: '', rhr: '', spo2: '', respRate: '', energy: 4, habits: [] };
+        const s = computeVitalsScores(dateStr);
+        const recColor = s.zone === 'green' ? 'var(--success)' : s.zone === 'yellow' ? 'var(--warning)' : s.zone === 'red' ? 'var(--error)' : 'var(--muted-foreground)';
+        const advice = s.zone === 'green' ? t('greenAdvice') : s.zone === 'yellow' ? t('yellowAdvice') : s.zone === 'red' ? t('redAdvice') : t('noVitalsAdvice');
+        const sleepHrs = Math.floor((Number(log.sleepTotalMin) || 0) / 60);
+        const sleepRemMin = (Number(log.sleepTotalMin) || 0) % 60;
+        const deepM = Number(log.deepMin) || 0, remM = Number(log.remMin) || 0, totalM = Math.max(1, Number(log.sleepTotalMin) || 1);
+        const lightM = Math.max(0, totalM - deepM - remM);
+        const activeHabits = new Set(log.habits || []);
+
+        const hrvDiff = Number(log.hrv) > 0 && s.baselines.count > 0 ? Math.round(Number(log.hrv) - s.baselines.hrv) : null;
+        const rhrDiff = Number(log.rhr) > 0 && s.baselines.count > 0 ? Math.round(Number(log.rhr) - s.baselines.rhr) : null;
+
+        root.innerHTML = `
+          <!-- Header & Date Picker -->
+          <section class="surface-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <h2 class="text-sm sm:text-base font-semibold">${escapeHtml(t('vitalsTitle'))}</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">${escapeHtml(t('vitalsSub'))}</p>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <input id="vitals-date" type="date" class="input-base py-1 text-xs tabular-nums" value="${dateStr}" />
+              ${Object.keys(state.vitalsLogs).length === 0 ? `<button type="button" id="btn-vitals-demo" class="btn-secondary px-3 py-1.5 text-xs">${escapeHtml(t('loadVitalsDemo'))}</button>` : `<button type="button" id="btn-vitals-clear" class="btn-ghost px-2.5 py-1 text-xs border border-[var(--border)]">${escapeHtml(t('clearVitals'))}</button>`}
+            </div>
+          </section>
+
+          <!-- 3 WHOOP-Style Circular Gauges -->
+          <section class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="vitals-gauge-card">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)]">${escapeHtml(t('recoveryWord'))}</div>
+              ${renderRingSVG(s.recovery, 100, recColor, s.recovery !== null ? `${s.recovery}%` : '—', s.zone === 'none' ? 'No data' : s.zone.toUpperCase())}
+              <div class="text-xs text-[var(--muted-foreground)] tabular-nums text-center">
+                HRV: <strong>${log.hrv || '—'}</strong> ms ${hrvDiff !== null ? `<span class="${hrvDiff >= 0 ? 'badge-success' : 'badge-warning'} px-1 rounded">${hrvDiff >= 0 ? '+' : ''}${hrvDiff}</span>` : ''} · RHR: <strong>${log.rhr || '—'}</strong>
+              </div>
+            </div>
+
+            <div class="vitals-gauge-card">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)]">${escapeHtml(t('sleepPerfWord'))}</div>
+              ${renderRingSVG(s.sleepPct, 100, 'var(--chart-1)', s.sleepPct !== null ? `${s.sleepPct}%` : '—', `${sleepHrs}h ${sleepRemMin}m`)}
+              <div class="w-full space-y-1.5">
+                <div class="stage-bar">
+                  <div style="width:${Math.round((deepM / totalM) * 100)}%; background: var(--chart-1);"></div>
+                  <div style="width:${Math.round((remM / totalM) * 100)}%; background: var(--success);"></div>
+                  <div style="width:${Math.round((lightM / totalM) * 100)}%; background: color-mix(in srgb, var(--chart-1) 35%, var(--secondary));"></div>
+                </div>
+                <div class="flex justify-between text-xs text-[var(--muted-foreground)] tabular-nums">
+                  <span>Deep ${deepM}m</span><span>REM ${remM}m</span><span>Light ${lightM}m</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="vitals-gauge-card">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)]">${escapeHtml(t('strainWord'))}</div>
+              ${renderRingSVG(s.strain, 21, 'var(--primary)', s.strain.toFixed(1), t('strainScale'))}
+              <div class="text-xs text-[var(--muted-foreground)] text-center">
+                ${state.workouts.some((w) => w.date === dateStr) ? (state.lang === 'gu' ? 'IronLog વર્કઆઉટમાંથી ઓટો ગણતરી' : 'Auto-calculated from IronLog workout') : (state.lang === 'gu' ? 'આજનું વર્કઆઉટ લૉગ કરો' : 'Log a workout to build Strain')}
+              </div>
+            </div>
+          </section>
+
+          <!-- Daily Coach Advice Banner -->
+          <section class="surface-card p-3.5 flex items-center gap-3 text-xs sm:text-sm" style="border-left: 4px solid ${recColor};">
+            <span class="font-bold shrink-0" style="color:${recColor};">${s.zone === 'green' ? 'READY' : s.zone === 'yellow' ? 'STEADY' : s.zone === 'red' ? 'RECOVER' : 'INFO'}</span>
+            <span>${escapeHtml(advice)}</span>
+          </section>
+
+          <!-- Trend Chart + Check-In Form -->
+          <section class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            <div class="surface-card p-4 lg:col-span-2 space-y-3 min-w-0">
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <div>
+                  <h3 class="text-sm font-semibold">${escapeHtml(t('trendTitle'))}</h3>
+                  <p class="text-xs text-[var(--muted-foreground)]">${escapeHtml(t('trendSub'))}</p>
+                </div>
+                <div class="text-xs text-[var(--muted-foreground)] tabular-nums">${escapeHtml(t('baselineLabel'))}: HRV <strong>${Math.round(s.baselines.hrv)}</strong> · RHR <strong>${Math.round(s.baselines.rhr)}</strong></div>
+              </div>
+              <div class="w-full min-w-0 relative"><canvas id="vitals-trend-chart" class="block w-full"></canvas></div>
+            </div>
+
+            <!-- Morning Check-In Form -->
+            <div class="surface-card p-4 space-y-3 min-w-0">
+              <h3 class="text-sm font-semibold">${escapeHtml(t('checkinTitle'))}</h3>
+              <div class="grid grid-cols-2 gap-2.5 text-xs">
+                <label class="space-y-1 text-[var(--muted-foreground)]"><span>${escapeHtml(t('sleepHrs'))}</span><input id="v-sleep-h" type="number" min="0" max="16" class="input-base w-full tabular-nums font-semibold" value="${sleepHrs}" /></label>
+                <label class="space-y-1 text-[var(--muted-foreground)]"><span>${escapeHtml(t('sleepMin'))}</span><input id="v-sleep-m" type="number" min="0" max="59" class="input-base w-full tabular-nums font-semibold" value="${sleepRemMin}" /></label>
+                <label class="space-y-1 text-[var(--muted-foreground)]"><span>${escapeHtml(t('hrvLabel'))}</span><input id="v-hrv" type="number" min="10" max="220" placeholder="58" class="input-base w-full tabular-nums font-semibold" value="${log.hrv || ''}" /></label>
+                <label class="space-y-1 text-[var(--muted-foreground)]"><span>${escapeHtml(t('rhrLabel'))}</span><input id="v-rhr" type="number" min="30" max="130" placeholder="58" class="input-base w-full tabular-nums font-semibold" value="${log.rhr || ''}" /></label>
+                <label class="space-y-1 text-[var(--muted-foreground)]"><span>${escapeHtml(t('deepMin'))}</span><input id="v-deep" type="number" min="0" max="300" class="input-base w-full tabular-nums" value="${deepM || ''}" /></label>
+                <label class="space-y-1 text-[var(--muted-foreground)]"><span>${escapeHtml(t('remMin'))}</span><input id="v-rem" type="number" min="0" max="300" class="input-base w-full tabular-nums" value="${remM || ''}" /></label>
+                <label class="space-y-1 text-[var(--muted-foreground)]"><span>${escapeHtml(t('spo2Label'))}</span><input id="v-spo2" type="number" min="80" max="100" placeholder="98" class="input-base w-full tabular-nums" value="${log.spo2 || ''}" /></label>
+                <label class="space-y-1 text-[var(--muted-foreground)]"><span>${escapeHtml(t('respLabel'))}</span><input id="v-resp" type="number" step="0.1" min="6" max="40" placeholder="14.2" class="input-base w-full tabular-nums" value="${log.respRate || ''}" /></label>
+              </div>
+              <div class="space-y-1">
+                <div class="text-xs text-[var(--muted-foreground)]">${escapeHtml(t('energyLabel'))} (1–5)</div>
+                <div class="flex items-center gap-1.5">${[1, 2, 3, 4, 5].map((n) => `<button type="button" class="energy-dot ${Number(log.energy) === n ? 'active' : ''}" data-energy="${n}">${n}</button>`).join('')}</div>
+              </div>
+              <button type="button" id="btn-save-vitals" class="btn-primary w-full py-2 text-xs sm:text-sm">${escapeHtml(t('saveVitals'))}</button>
+            </div>
+          </section>
+
+          <!-- Daily Habits Journal + Health Data Import -->
+          <section class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="surface-card p-4 space-y-3">
+              <h3 class="text-sm font-semibold">${escapeHtml(t('journalTitle'))}</h3>
+              <div class="flex flex-wrap gap-2">
+                ${JOURNAL_HABITS.map((h) => {
+                  const on = activeHabits.has(h.id);
+                  const cls = on ? (h.warn ? 'warn-on' : 'on') : '';
+                  return `<button type="button" class="journal-chip ${cls}" data-habit="${h.id}">${on ? (h.warn ? '⚠ ' : '✓ ') : ''}${escapeHtml(state.lang === 'gu' ? h.gu : h.en)}</button>`;
+                }).join('')}
+              </div>
+            </div>
+
+            <div class="surface-card p-4 space-y-2.5 flex flex-col justify-between">
+              <div class="space-y-1">
+                <h3 class="text-sm font-semibold">${escapeHtml(t('importTitle'))}</h3>
+                <p class="text-xs text-[var(--muted-foreground)]">${escapeHtml(t('importSub'))}</p>
+              </div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <label class="btn-primary px-3.5 py-2 text-xs cursor-pointer inline-flex items-center">
+                  ${escapeHtml(t('importBtn'))}
+                  <input id="inp-health-import" type="file" accept=".json,.xml,.csv,application/json,text/xml,text/csv" class="hidden" />
+                </label>
+                <span class="text-xs text-[var(--muted-foreground)]">${Object.keys(state.vitalsLogs).length} ${state.lang === 'gu' ? 'દિવસ સેવ' : 'days saved'}</span>
+              </div>
+            </div>
+          </section>
+        `;
+
+        document.getElementById('vitals-date').onchange = (e) => { state.vitalsDate = e.target.value; saveState(); renderVitals(); };
+        document.getElementById('btn-vitals-demo')?.addEventListener('click', () => {
+          state.vitalsLogs = generateSampleVitals(); saveState(); renderVitals();
+          showToast(state.lang === 'gu' ? '૧૪-દિવસ સેમ્પલ લોડ થયું!' : '14-day sample loaded!', 'info');
+        });
+        document.getElementById('btn-vitals-clear')?.addEventListener('click', () => {
+          state.vitalsLogs = {}; saveState(); renderVitals();
+          showToast(state.lang === 'gu' ? 'હેલ્થ ડેટા સાફ થયું' : 'Health logs cleared', 'info');
+        });
+        let pickedEnergy = Number(log.energy) || 4;
+        root.querySelectorAll('.energy-dot').forEach((b) => {
+          b.onclick = () => {
+            pickedEnergy = Number(b.dataset.energy);
+            root.querySelectorAll('.energy-dot').forEach((x) => x.classList.toggle('active', Number(x.dataset.energy) === pickedEnergy));
+          };
+        });
+        document.getElementById('btn-save-vitals').onclick = () => {
+          const sh = Math.max(0, parseInt(document.getElementById('v-sleep-h').value, 10) || 0);
+          const sm = Math.max(0, Math.min(59, parseInt(document.getElementById('v-sleep-m').value, 10) || 0));
+          const existing = state.vitalsLogs[dateStr] || {};
+          state.vitalsLogs[dateStr] = {
+            ...existing,
+            sleepTotalMin: sh * 60 + sm,
+            deepMin: parseInt(document.getElementById('v-deep').value, 10) || 0,
+            remMin: parseInt(document.getElementById('v-rem').value, 10) || 0,
+            hrv: parseFloat(document.getElementById('v-hrv').value) || '',
+            rhr: parseFloat(document.getElementById('v-rhr').value) || '',
+            spo2: parseFloat(document.getElementById('v-spo2').value) || '',
+            respRate: parseFloat(document.getElementById('v-resp').value) || '',
+            energy: pickedEnergy,
+            habits: existing.habits || [],
+          };
+          saveState(); renderVitals();
+          showToast(state.lang === 'gu' ? 'મોર્નિંગ ચેક-ઇન સેવ થયું!' : 'Morning check-in saved!', 'success');
+        };
+        root.querySelectorAll('.journal-chip').forEach((b) => {
+          b.onclick = () => {
+            const h = b.dataset.habit;
+            const cur = state.vitalsLogs[dateStr] || { sleepTotalMin: 450, habits: [] };
+            const set = new Set(cur.habits || []);
+            if (set.has(h)) set.delete(h); else set.add(h);
+            state.vitalsLogs[dateStr] = { ...cur, habits: [...set] };
+            saveState(); renderVitals();
+          };
+        });
+        document.getElementById('inp-health-import')?.addEventListener('change', (ev) => {
+          const f = ev.target.files?.[0]; if (f) importHealthFile(f);
+        });
+
+        drawVitalsTrendChart();
+        const cv = document.getElementById('vitals-trend-chart');
+        if (cv) {
+          cv.onmousemove = (e) => {
+            if (!vitalsChartInstance?.rects?.length) return;
+            const mx = e.clientX - cv.getBoundingClientRect().left;
+            const idx = vitalsChartInstance.rects.findIndex((r) => mx >= r.x && mx <= r.x + r.w);
+            drawVitalsTrendChart(idx);
+            if (idx >= 0) {
+              const it = vitalsChartInstance.days[idx];
+              showTooltip(`<div class="font-semibold">${fmtMedDate(it.date)}</div><div class="tabular-nums">Recovery: <strong>${it.score.recovery !== null ? it.score.recovery + '%' : '—'}</strong> · Strain: <strong>${it.score.strain.toFixed(1)}</strong></div>`, e.clientX, e.clientY);
+            } else hideTooltip();
+          };
+          cv.onmouseleave = () => { drawVitalsTrendChart(-1); hideTooltip(); };
+        }
+      }
+
       // --- Tab 4: Overview ---
       function renderOverview() {
         const root = document.getElementById('tab-overview'), buckets = computeWeeklyBuckets(state.rangeWeeks), curB = buckets[buckets.length - 1];
@@ -1733,6 +2275,7 @@
         document.getElementById('nav-plan').textContent = t('navPlan');
         document.getElementById('nav-logger').textContent = t('navLogger');
         document.getElementById('nav-guide').textContent = t('navGuide');
+        document.getElementById('nav-vitals').textContent = t('navVitals');
         document.getElementById('nav-overview').textContent = t('navOverview');
         document.getElementById('nav-progress').textContent = t('navProgress');
         document.getElementById('nav-history').textContent = t('navHistory');
@@ -1756,10 +2299,11 @@
       }
       function renderActiveTab() {
         syncHeaderUI();
-        ['plan', 'logger', 'guide', 'overview', 'progress', 'history'].forEach((k) => document.getElementById(`tab-${k}`).classList.toggle('hidden', state.activeTab !== k));
+        ['plan', 'logger', 'guide', 'vitals', 'overview', 'progress', 'history'].forEach((k) => document.getElementById(`tab-${k}`).classList.toggle('hidden', state.activeTab !== k));
         if (state.activeTab === 'plan') renderPlan();
         else if (state.activeTab === 'logger') renderLogger();
         else if (state.activeTab === 'guide') renderGuide();
+        else if (state.activeTab === 'vitals') renderVitals();
         else if (state.activeTab === 'overview') renderOverview();
         else if (state.activeTab === 'progress') renderProgress();
         else if (state.activeTab === 'history') renderHistory();
@@ -1773,8 +2317,8 @@
       document.getElementById('unit-lb').addEventListener('click', () => { if (state.unit !== 'lb') { state.unit = 'lb'; saveState(); renderActiveTab(); } });
       document.getElementById('btn-header-next').addEventListener('click', () => { const n = getNextScheduledSlot(); startProgramDay(n.week, n.day); });
 
-      window.addEventListener('themechange', () => { if (state.activeTab === 'overview') drawVolumeChart(); if (state.activeTab === 'progress') drawProgressChart(); });
-      let rf = null; window.addEventListener('resize', () => { if (rf) cancelAnimationFrame(rf); rf = requestAnimationFrame(() => { if (state.activeTab === 'overview') drawVolumeChart(); if (state.activeTab === 'progress') drawProgressChart(); }); });
+      window.addEventListener('themechange', () => { if (state.activeTab === 'vitals') drawVitalsTrendChart(); if (state.activeTab === 'overview') drawVolumeChart(); if (state.activeTab === 'progress') drawProgressChart(); });
+      let rf = null; window.addEventListener('resize', () => { if (rf) cancelAnimationFrame(rf); rf = requestAnimationFrame(() => { if (state.activeTab === 'vitals') drawVitalsTrendChart(); if (state.activeTab === 'overview') drawVolumeChart(); if (state.activeTab === 'progress') drawProgressChart(); }); });
 
 
       function updIOSBanner() {
